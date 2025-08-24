@@ -1,0 +1,14 @@
+duckduckgo_search==6.3.5
+trafilatura==1.12.0
+sentence-transformers==3.0.1
+transformers==4.42.4
+torch>=2.2
+fastapi==0.111.0
+uvicorn==0.30.1
+pydantic==2.7.4
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.4.2
+beautifulsoup4==4.12.3
+httpx==0.27.0
+streamlit==1.36.0
